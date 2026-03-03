@@ -1,39 +1,24 @@
-var myArray=[[1,2,3],[4,5,6],[7,8,9]]
-
-myArray.pop()//can only pop the last one
-myArray.shift()//pop the first one
-myArray.unshift([0,0,0])
-myArray[0][2]=6.2
-myArray.push([3,4]);
-
-console.log(myArray)
-
-function a(){
-   hi=5
-  console.log(hi)
-}
-a();
-console.log(hi)
-
-function queue(stuff,item){
-stuff.push(item);
-stuff.shift();
-return stuff
+music={
+  "2548":{
+  "album":"1999",
+  "tracks":["song1","song2"]
+},
+  "2549":{
+    "album":"1990",
+    "tracks":["song3","song4"]
+  }
 }
 
-things=[1,2,3,4,5];
+function updateMusic(id,prop,value){
+  if (value===""){
+    delete music[id][prop]
+  }else if (prop==="tracks"){
+    music[id][prop]=music[id][prop] || []
+    music[id][prop].push(value)
+  }else{
+    music[id][prop]=value
+  }
+  return music
+}
 
-console.log("Before: "  + JSON.stringify(things))
-console.log("Before: " + JSON.stringify(queue(things, 6)));
-console.log("After: " + JSON.stringify(queue(things, 6)));
-
-something={"pal":"one",hai:"two","five":"three"}
-
-console.log(something.hai);
-console.log(something["hai"])
-console.log(something.five)
-console.log(something["five"])
-something.og="woof"
-something["gay"]="meow"
-delete something.pal
-console.log(something)
+console.log(updateMusic("2549","tracks","song5"));
