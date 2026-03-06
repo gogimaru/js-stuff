@@ -1,3 +1,5 @@
+
+
 var i=0
 myarray=[]
 while (i<3){
@@ -19,7 +21,10 @@ for(var o=1;o<20;o+=2){
 console.log(miarray)
 
 
-
+const sum=(...args)=>{
+  return args.reduce((a,b)=>a+b,0)
+}
+console.log(sum(1,2,3,4,5,6))
 
 
 
