@@ -1,22 +1,64 @@
-p{
-    text-align:center;
-    font-family:Arial, Helvetica, sans-serif;
-    font-size:3em;
-    padding-top:50px;
-    display:block;
+/* h1{color:white;}
 
+html{background-color:rgb(30, 43, 56)}
+
+li{background-color: white;
+list-style-type: none}
+
+
+.container{border:2px solid white;
+text-align:center;
+width:40%;
+justify-content: center;} */
+
+/* 1. The Background */
+body {
+  background: linear-gradient(to bottom, #111820, #2C3E50);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* Centers the box horizontally */
+  align-items: center;     /* Centers the box vertically */
+  margin: 0;
+  font-family: Arial, sans-serif;
 }
 
-.bankai{
-    text-align: center;
-    color:white;
-    background-color: rgb(32, 210, 151);
-    transition:background-color 0.25s;
-    cursor:pointer;
-    font-size:1.5em;
-
+/* 2. The White Border Box (The Container) */
+.container {
+  border: 2px solid #ffffff;
+  border-radius: 15px;      /* Rounded corners */
+  padding: 30px;
+  padding-top:20px;
+  width: 400px;             /* Fixed width like the pic */
+  text-align: center;
+  margin:20px;
 }
 
-#div{text-align:center;}
+/* 3. The Title */
+h1 {
+  color: white;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
 
-.bankai:hover{background-color: rgb(17, 162, 114);}
+/* 4. The List */
+ul {
+  list-style-type: none;    /* Removes the dots */
+  padding: 0;
+  margin: 0;
+  border-radius: 5px;
+  overflow: hidden;         /* Keeps items inside the corners */
+}
+
+/* 5. The List Items */
+.listz {
+  background-color: #e9ecef; /* Light grey background */
+  color: #333;
+  padding: 12px;
+  border-bottom: 1px solid #111;
+  font-size: 20px; /* Thin dark line between items */
+}
+
+/* Removes the line from the very last item */
+li:last-child {
+  border-bottom: none;
+}
